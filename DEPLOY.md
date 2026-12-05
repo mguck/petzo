@@ -18,7 +18,14 @@
 | DNS | `petzo.xyz` → CNAME `petzo-4tx.pages.dev`（proxied，橙云）|
 | DNS | `www.petzo.xyz` → CNAME `petzo-4tx.pages.dev`（proxied）|
 | SSL | Google Trust Services，CN=petzo.xyz，有效期至 2027-03-04 |
-| 当前 production 部署 | `c1669c40`，16 个文件，13 篇文章全部验证 HTTP 200 |
+| 当前 production 部署 | `3d0982ac`，40 个文件（含 24 张图片），13 篇文章全部验证 HTTP 200 |
+
+## 视觉升级（2026-12-05）
+
+- 用 AI 生成 12 张定制犬猫摄影图，裁掉水印、转 WebP，按文章 slug 命名
+- 每篇文章在 byline 后插入头图（`/assets/<slug>.webp`），首页 12 张卡片加缩略图（`/assets/<slug>-thumb.webp`）
+- 头图约 50KB、缩略图约 13KB，全部图片共 1.1M，加载很轻
+- 关联提交：`4306715`（已推送到 GitHub）
 
 ## 部署方式
 
