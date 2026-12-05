@@ -98,6 +98,17 @@ ul,ol{margin:0 0 18px;padding-left:22px}
 li{margin:0 0 8px}
 li::marker{color:var(--muted)}
 
+/* ---------- hero image ---------- */
+.hero-img{
+  margin:28px 0 4px;
+}
+.hero-img img{
+  display:block;width:100%;height:auto;
+  aspect-ratio:1200 / 745;object-fit:cover;
+  border:1px solid var(--line);border-radius:5px;
+  background:var(--line-2);
+}
+
 /* ---------- answer box ---------- */
 .answer{
   background:var(--paper);
@@ -151,8 +162,18 @@ th:first-child,td:first-child{min-width:104px}
   display:block;text-decoration:none;color:inherit;
   background:var(--paper);border:1px solid var(--line);border-radius:4px;
   padding:18px 20px;transition:border-color .15s, transform .15s;
+  overflow:hidden;
 }
 .card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card-thumb{
+  margin:-18px -20px 16px;overflow:hidden;
+  border-bottom:1px solid var(--line);background:var(--line-2);
+}
+.card-thumb img{
+  display:block;width:100%;height:auto;aspect-ratio:640 / 398;object-fit:cover;
+  transition:transform .3s ease;
+}
+.card:hover .card-thumb img{transform:scale(1.035)}
 .card .k{
   font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
   color:var(--muted);font-weight:700;
