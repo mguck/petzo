@@ -18,7 +18,8 @@
 | DNS | `petzo.xyz` → CNAME `petzo-4tx.pages.dev`（proxied，橙云）|
 | DNS | `www.petzo.xyz` → CNAME `petzo-4tx.pages.dev`（proxied）|
 | SSL | Google Trust Services，CN=petzo.xyz，有效期至 2027-03-04 |
-| 当前 production 部署 | `3d0982ac`，40 个文件（含 24 张图片），13 篇文章全部验证 HTTP 200 |
+| 当前 production 部署 | Git 自动部署（GitHub `mguck/petzo` → Cloudflare Pages），13 篇文章 + 24 张图片 |
+| GitHub 自动部署 | ✅ 已接通（2026-12-06），push `main` 即自动部署 |
 
 ## 视觉升级（2026-12-05）
 
@@ -31,7 +32,7 @@
 
 当前是 **wrangler direct upload**（直接上传静态文件）。这种方式稳定，但需要手动执行 `wrangler pages deploy` 才能更新。
 
-### 待完成：改成 GitHub 自动部署（需你在浏览器操作 1 次）
+### ✅ GitHub 自动部署（已完成，2026-12-06）
 
 Cloudflare 连接 GitHub 必须走一次 OAuth 授权，无法用 API 代劳。步骤：
 
